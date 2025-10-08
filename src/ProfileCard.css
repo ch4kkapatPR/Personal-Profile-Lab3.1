@@ -1,0 +1,277 @@
+
+.profile-card {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ffffff 0%, #f7f9fc 100%);
+  color: #333;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* ===== Header & Avatar ===== */
+.profile-header {
+  text-align: center;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.profile-avatar {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  background: #4a90e2;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.profile-name {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.student-id {
+  display: inline-block;
+  background: rgba(0,0,0,0.05);
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+/* ===== Profile Info ===== */
+.profile-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.info-item {
+  background: rgba(0,0,0,0.03);
+  padding: 8px 10px;
+  border-radius: 8px;
+  text-align: center;
+  transition: background 0.3s ease;
+}
+
+.info-label {
+  font-weight: bold;
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.info-value {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* ===== Hobbies ===== */
+.hobbies-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hobby-item {
+  background: rgba(0,0,0,0.03);
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.hobby-item:hover {
+  background: rgba(0,0,0,0.06);
+  transform: scale(1.05);
+}
+
+/* ===== Skills ===== */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-tag {
+  background: #e0e7ff;
+  color: #1e3a8a;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.skill-tag:hover {
+  background: #c7d2fe;
+  transform: scale(1.05);
+}
+
+/* ===== Achievements ===== */
+.achievements {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+  justify-content: center;
+}
+
+.badge {
+  background: #fde68a;
+  color: #92400e;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-weight: 500;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+.badge:hover {
+  background: #fcd34d;
+}
+
+/* ===== Social Links ===== */
+.social-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.social-link {
+  background: #edf2f7;
+  padding: 6px 10px;
+  border-radius: 8px;
+  color: #1a202c;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.social-link:hover {
+  background: #cbd5e0;
+  transform: scale(1.05);
+}
+
+/* ===== Contact Button ===== */
+.contact-button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 20px;
+  background: #38bdf8;
+  color: #fff;
+  font-weight: bold;
+  font-size: 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-button:hover {
+  background: #0ea5e9;
+  transform: scale(1.03);
+}
+
+/* ===== Theme Toggle ===== */
+.theme-toggle {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #4a90e2;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: #357ab7;
+  transform: scale(1.05);
+}
+
+/* ===== Dark Mode ===== */
+.profile-card.dark {
+  background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);
+  color: #f1f5f9;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+.profile-card.dark .profile-avatar {
+  background: #63b3ed;
+  color: #1a202c;
+}
+
+.profile-card.dark .info-item,
+.profile-card.dark .hobby-item,
+.profile-card.dark .skill-tag,
+.profile-card.dark .badge {
+  background: rgba(255,255,255,0.1);
+  color: #f1f5f9;
+}
+
+.profile-card.dark .skill-tag {
+  background: #334155;
+}
+
+.profile-card.dark .contact-button {
+  background: #60a5fa;
+  color: #1e3a8a;
+}
+
+.profile-card.dark .social-link {
+  background: #2d3748;
+  color: #f1f5f9;
+}
+
+.profile-card.dark .social-link:hover {
+  background: #4a5568;
+}
+
+.profile-card.dark .theme-toggle {
+  background: #e2e8f0;
+  color: #1a202c;
+}
+
+.profile-card.dark .theme-toggle:hover {
+  background: #cbd5e1;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .profile-info {
+    grid-template-columns: 1fr;
+  }
+  
+  .skills {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  
+  .hobbies-list {
+    gap: 6px;
+  }
+}
