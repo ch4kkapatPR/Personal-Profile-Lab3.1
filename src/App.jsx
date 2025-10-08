@@ -29,8 +29,8 @@ function App() {
         ],
         socialLinks: [
             { platform: "GitHub", url: "https://github.com/ch4kkapatpr", icon: <FaGithub /> },
-            { platform: "Youtube", url: "https://youtube.com/@ch4kkapatpr", icon: <FaYoutube /> },
-            { platform: "Facebook", url: "https://facebook.com/ch4kkapatpr", icon: <FaFacebook /> }
+            { platform: "Youtube", url: "https://www.youtube.com", icon: <FaYoutube /> },
+            { platform: "Facebook", url: "https://facebook.com", icon: <FaFacebook /> }
         ]
 
     };
